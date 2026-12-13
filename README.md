@@ -37,3 +37,9 @@ Tebogo Xolane Ranuga
 - [x] Initial project documentation
 - [x] GitHub repository created
 - [ ] System implementation
+
+## Upcoming Features
+
+- Employee ticket submission
+- Ticket priority management
+- Ticket status tracking
