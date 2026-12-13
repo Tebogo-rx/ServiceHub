@@ -46,4 +46,8 @@ Tebogo Xolane Ranuga
 
 ## ServiceHub Description
 
+<<<<<<< HEAD
 ServiceHub allows employees to report IT-related problems.
+=======
+ServiceHub allows technicians to manage and resolve IT-related problems.
+>>>>>>> feature/technician-description
