@@ -43,3 +43,7 @@ Tebogo Xolane Ranuga
 - Employee ticket submission
 - Ticket priority management
 - Ticket status tracking
+
+## ServiceHub Description
+
+ServiceHub allows technicians to manage and resolve IT-related problems.
