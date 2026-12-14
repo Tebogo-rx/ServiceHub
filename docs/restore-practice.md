@@ -1,5 +1,5 @@
 # Git Restore Practice
 
-ServiceHub is an online shopping system.
+ServiceHub is an IT Support Ticketing System.
 
-This system allows customers to purchase products.
+This system allows employees to report IT problems.
